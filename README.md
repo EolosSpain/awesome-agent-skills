@@ -48,7 +48,7 @@ Before installing or using any Agent Skill, review potential security risks and 
 
 Recommended tools:
 
-- [Synk Skill Security Scanner](https://github.com/snyk/agent-scan)
+- [Snyk Skill Security Scanner](https://github.com/snyk/agent-scan)
 - [Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)
 
 Agent skills can include prompt injections, tool poisoning, hidden malware payloads, or unsafe data handling patterns. Always review the code and use skills at your own discretion.
@@ -794,6 +794,7 @@ Official Web3 and trading skills from the Binance team. Includes crypto market d
 - **[Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** - X/Twitter data platform: extractions, monitoring, draws, MCP server
 - **[SHADOWPR0/beautiful_prose](https://github.com/SHADOWPR0/beautiful_prose)** - Hard-edged writing style contract for timeless, forceful English prose without AI tics
 - **[blader/humanizer](https://github.com/blader/humanizer)** - Remove signs of AI-generated writing from text, making it sound more natural and human
+- **[Xquik-dev/tweetclaw](https://github.com/Xquik-dev/tweetclaw/tree/master/skills/tweetclaw)** - OpenClaw plugin for reviewed X/Twitter automation
 
 </details>
 
